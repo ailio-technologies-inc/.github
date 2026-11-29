@@ -1,14 +1,14 @@
 <p align="center">
-  <a href="https://ailio.dev">
+  <a href="https://ailio.ca">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="ailio-wordmark-light.png">
-      <img src="ailio-wordmark-ink.png" alt="Ailio" width="200">
+      <source media="(prefers-color-scheme: dark)" srcset="ailio-wide-light.png">
+      <img src="ailio-wide-ink.png" alt="Ailio Technologies Inc." width="520">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  Ailio Technologies builds software in Canada. Our open-source work lives at <a href="https://ailio.dev"><b>ailio.dev</b></a>.
+  <a href="https://ailio.ca"><b>Ailio Technologies</b></a> builds software in Canada. Our open-source work lives at <a href="https://ailio.dev"><b>ailio.dev</b></a>.
 </p>
 
 <p align="center">
