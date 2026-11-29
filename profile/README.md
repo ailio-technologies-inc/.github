@@ -1,0 +1,37 @@
+<p align="center">
+  <a href="https://ailio.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="ailio-wordmark-light.png">
+      <img src="ailio-wordmark-ink.png" alt="Ailio" width="200">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  Ailio Technologies builds software in Canada. Our open-source work lives at <a href="https://ailio.dev"><b>ailio.dev</b></a>.
+</p>
+
+<p align="center">
+  <a href="https://ailio.dev">ailio.dev</a> ·
+  <a href="https://ailio.ca">ailio.ca</a> ·
+  <a href="https://github.com/ailio-technologies-inc/homebrew-tap">Homebrew tap</a>
+</p>
+
+## Open source
+
+| | Project | What it does | Get it |
+|---|---|---|---|
+| <img src="tailfuse-icon.png" width="32" alt=""> | [**Tailfuse**](https://github.com/ailio-technologies-inc/tailfuse) | Several Tailscale tailnets online at once, from the menu bar. macOS, Windows and Linux. | [tailfuse.ailio.dev](https://tailfuse.ailio.dev) |
+| <img src="dagpeek-icon.png" width="32" alt=""> | [**Dagpeek**](https://github.com/ailio-technologies-inc/dagpeek) | What your Dagu server is running, what's queued and what failed. macOS and Windows. | [dagpeek.ailio.dev](https://dagpeek.ailio.dev) |
+
+Both install with Homebrew:
+
+```sh
+brew install --cask ailio-technologies-inc/tap/tailfuse ailio-technologies-inc/tap/dagpeek
+```
+
+Everything here is MIT-licensed. Issues and pull requests are welcome on each repo.
+
+## Our products
+
+[Hey Town Hall](https://heytownhall.com) · [Clinicly](https://clinicly.ca) · [Hunch](https://hunch.money) · [Crenel](https://crenel.ca) · [Care in Your Language](https://careinyourlanguage.ca)
