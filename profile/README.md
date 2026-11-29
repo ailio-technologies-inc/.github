@@ -23,14 +23,15 @@
 |---|---|---|---|
 | <img src="tailfuse-icon.png" width="32" alt=""> | [**Tailfuse**](https://github.com/ailio-technologies-inc/tailfuse) | Several Tailscale tailnets online at once, from the menu bar. macOS, Windows and Linux. | [tailfuse.ailio.dev](https://tailfuse.ailio.dev) |
 | <img src="dagpeek-icon.png" width="32" alt=""> | [**Dagpeek**](https://github.com/ailio-technologies-inc/dagpeek) | What your Dagu server is running, what's queued and what failed. macOS and Windows. | [dagpeek.ailio.dev](https://dagpeek.ailio.dev) |
+| <img src="agentferry-icon.svg" width="32" alt=""> | [**AgentFerry**](https://github.com/ailio-technologies-inc/agentferry) | Account sync for Claude Code, Codex and pi on every machine. Open source and peer to peer. | [agentferry.ailio.dev](https://agentferry.ailio.dev) |
 
-Both install with Homebrew:
+Tailfuse and Dagpeek install with Homebrew:
 
 ```sh
 brew install --cask ailio-technologies-inc/tap/tailfuse ailio-technologies-inc/tap/dagpeek
 ```
 
-Everything here is MIT-licensed. Issues and pull requests are welcome on each repo.
+Each project's license is in its repository. Issues and pull requests are welcome.
 
 ## Our products
 
